@@ -1,1 +1,8 @@
-Welcome to the dev_smack_swing wiki!
+smack swing is a Swing-based framework containing the classic libraries
+
+* BSAF
+* Swing/X
+* Minor smack-specific enhancements
+
+
+
