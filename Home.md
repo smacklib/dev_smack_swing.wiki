@@ -1,7 +1,7 @@
 smack::swing is a Swing-based framework containing the classic libraries
 
 * BSAF (A *Better Swing Application Framework* that adds functionality that helps in overall construction of Swing-applications.)
-* Swing/X (A collection of hi-quality Swing components that add a lot of functinality to the core Swing classes.)
+* Swing/X (A collection of hi-quality Swing components that add a lot of functionality to the core Swing classes.)
 * Minor smack-specific enhancements
 
 # Goals
