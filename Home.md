@@ -19,7 +19,7 @@ Our reasons for that were:
 
 * Compared to Swing JavaFx is handled as a third party component while Swing is part of the Jdk and requires no additional dependency.
 * It is not possible to write in Java FX a component that is on a par with existing components.  Important basic functionality of the existing system is package local or otherwise out of access for user-rolled components.
-* A lot of system specific dependencies that are a problem if one wants to distribute the created applications.
+* A lot of system-specific dependencies that are a problem if one wants to distribute the created applications.
 
 That we cannot use the property system that comes with Java FX is a big disadvantage since this was a great piece of functionality we used in many places.
 
